@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Selamat Ulang Tahun</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="decorations">
+    <div class="heart" style="left: 10%; animation-delay: 0s;">💖</div>
+    <div class="heart" style="left: 20%; animation-delay: 2s;">✨</div>
+    <div class="heart" style="left: 35%; animation-delay: 4s;">🌸</div>
+    <div class="heart" style="left: 50%; animation-delay: 1s;">💖</div>
+    <div class="heart" style="left: 65%; animation-delay: 3s;">✨</div>
+    <div class="heart" style="left: 80%; animation-delay: 5s;">🌸</div>
+    <div class="heart" style="left: 90%; animation-delay: 2s;">💖</div>
+  </div>
+
+  <div id="age-modal" class="modal open">
+    <div class="modal-content">
+      <div class="logo-18">18+</div>
+      <h2 id="age-question">Apakah kamu sudah berumur 18 tahun?</h2>
+      <p style="color: var(--text-light); margin-top: 10px;">Ciee... udah gede ya? 🌸</p>
+      <div class="age-buttons">
+        <button id="age-yes" class="btn primary large">Yes</button>
+        <button id="age-no" class="btn large">No</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="confirm-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2 id="confirm-question">Yakin nih?</h2>
+      <p style="color: var(--text-light); margin-top: 10px;">Jangan bohong ya, nanti idungnya panjang! 🤥💕</p>
+      <div class="age-buttons">
+        <button class="btn primary large confirm-yes">Yes</button>
+        <button class="btn large confirm-yes">Yes</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="birth-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>Verifikasi Tanggal Lahir</h2>
+      <p class="clue" style="color: var(--text-light); margin-top: 6px;">Tanggal lahir Elsa</p>
+      <div style="margin-top:12px;">
+        <input id="birth-input" type="date" aria-label="Tanggal lahir" />
+      </div>
+      <div class="age-buttons" style="margin-top:18px;">
+        <button id="birth-submit" class="btn primary large">Submit</button>
+        <button id="birth-cancel" class="btn large">Cancel</button>
+      </div>
+      <p id="birth-error" style="color:#c0392b; margin-top:10px; display:none;"></p>
+    </div>
+  </div>
+
+  <div id="page">
+    <header class="site-header">
+      <nav>
+        <select id="lang-select" class="lang-select" aria-label="Language">
+          <option value="id">Indonesia</option>
+          <option value="en">English</option>
+          <option value="ko">한국어</option>
+          <option value="th">ไทย</option>
+        </select>
+        <a id="nav-home" href="#landing">Home</a>
+        <a id="nav-ucapan" href="#ucapan">Ucapan</a>
+        <a id="nav-gallery" href="#gallery">Gallery</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="landing" class="hero">
+        <div class="hero-inner">
+          <h1 id="hero-title">Selamat Ulang Tahun, Elsa!</h1>
+          <p id="hero-sub" class="sub">Semoga bahagia selalu</p>
+          <a id="btn-ucapan" href="#ucapan" class="btn big">Lihat Ucapan</a>
+        </div>
+      </section>
+
+      <section id="ucapan" class="ucapan">
+        <div class="card">
+          <div class="photo-wrap">
+            
+            <img id="sunoo-photo" src="suno-removebg-preview.png" alt="Sunoo" />
+          </div>
+          <div class="message">
+            <h2 id="ucapan-title">Untuk Elsa</h2>
+            <p id="wish-text"></p>
+
+            <div class="controls">
+              <button id="prev" class="btn">Previous</button>
+              <button id="play" class="btn primary">Start</button>
+              <button id="stop" class="btn">Stop</button>
+              <button id="next" class="btn">Next</button>
+              <label class="loop"><input type="checkbox" id="loop"> <span id="loop-label">Loop</span></label>
+            </div>
+
+            <div class="playlist">
+              <select id="track-list"></select>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="gallery">
+        <h2 id="gallery-title">Gallery</h2>
+        <div id="gallery-grid" class="grid"></div>
+      </section>
+    </main>
+
+    <footer id="footer-text" class="site-footer">Made with love, a little pink, and a dash of Korea.</footer>
+  </div>
+
+  <div id="img-modal" class="img-modal hidden">
+    <div class="img-modal-inner">
+      <button id="img-close" class="btn">Close</button>
+      <button id="img-prev" class="btn img-nav" aria-label="Previous">‹</button>
+      <img id="img-viewer" src="" alt="view" />
+      <button id="img-next" class="btn img-nav" aria-label="Next">›</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
